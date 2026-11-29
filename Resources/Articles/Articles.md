@@ -9,6 +9,7 @@ Saved long-form reading.
 - [[$1 Million, 10 Years, Zero Excuses]]
 - [[20 life-changing reads from the golden era of the internet]]
 - [[How To Develop Your Brand's Social Show (Step-by-Step)]]
+- [[How to Give Claude a Social Media Brain in 10 Minutes (Complete Guide)]]
 - [[How to NOT kill your Software Development career in 2026]]
 - [[How to articulate yourself intelligently]]
 - [[How to fix your entire life in 1 day]]
