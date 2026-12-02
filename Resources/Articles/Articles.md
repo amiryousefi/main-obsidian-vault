@@ -17,3 +17,4 @@ Saved long-form reading.
 - [[Kieran Drew - 6-step storytelling framework]]
 - [[lazy ambitious. the worst kind of stuck]]
 - [[Ali Abdaal - What To Do With Your Life/Ali Abdaal - What To Do With Your Life|Ali Abdaal — What To Do With Your Life]]
+- [[Your Entire Life Changes When You Realize Getting Rich Is A Skill Issue]]
