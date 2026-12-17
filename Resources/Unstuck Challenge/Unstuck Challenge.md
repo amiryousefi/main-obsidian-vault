@@ -35,6 +35,10 @@ So if you haven’t already, join the [~~Discord group~~](https://mattdavella.us
 
 [[Unstuck Challenge - Day 5]]
 
+### Habit Check-ins
+
+[[Unstuck Challenge - Habit Check-ins (Dec 13-17, 2026)]]
+
 ### My Notes
 
 - The most important thing is to take action
