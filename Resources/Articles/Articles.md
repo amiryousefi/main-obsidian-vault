@@ -18,3 +18,4 @@ Saved long-form reading.
 - [[lazy ambitious. the worst kind of stuck]]
 - [[Ali Abdaal - What To Do With Your Life/Ali Abdaal - What To Do With Your Life|Ali Abdaal — What To Do With Your Life]]
 - [[Your Entire Life Changes When You Realize Getting Rich Is A Skill Issue]]
+- [[How to Grow a Personal Brand From Zero in 2027 (Full Playbook)]]
