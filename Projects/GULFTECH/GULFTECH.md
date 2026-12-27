@@ -1,27 +1,39 @@
 ---
-status: active
 created: 2026-07-31
+updated: 2026-12-27
+status: active
+tags:
+  - gulftech
+  - projects
 ---
 
-# GULFTECH
+# GULFTECH (Dubai)
 
-Premium, founder-led tech studio in planning. The personal brand is the
-acquisition engine; GULFTECH is the execution engine — see
-[[Amir 2.0 and GULFTECH]].
+Premium, founder-led AI & software studio based in Dubai (formal/license reference: **Gulftech Pioneer L.L.C-FZ** / Gulf Tech Industries). Revenue target: **$500,000 USD**.
 
-Target under assessment: **$500K in 6 months** from a standing start.
-[[Reality Check]] does the math on whether that's ambitious or delusional —
-read it before the rest.
+## Core Products
+- [[Agentic Commerce]] — Full e-commerce platform with an autonomous agentic admin layer (built-in agents + client AI connection).
+- [[VenueOps]] — Multi-branch venue & station management with AI CRM, churn/session analytics, and dynamic pricing/promotions.
+- [[GULFTECH Media]] — White-label, YouTube-class niche video & media ecosystem with Web3 tokenomics, governance, and dual creator/viewer revenue sharing.
 
-## The plan
-- [[Reality Check]] — is $500K in 6 months doable? The three structural paths
-- [[Revenue Strategy]] — the pipeline maths, engineered backward from the goal
-- [[Gap Analysis]] — what stands between zero and $500K (operations, sales, positioning)
-- [[Target Audiences]] — the three premium buyer profiles
-- [[Products and Services]] — what to sell now vs. the "future product" distraction
-- [[Company Structure]] — the Hollywood Studio model instead of a fictional 15-person agency
-- [[Website Content]] — building trust from zero
-- [[Builders Leap Role]] — assessment of the dormant [[Builders Leap Content]] account
+## Governance & Decisions
+- [[Decision Log]] — Running log of settled company, product, and workspace decisions.
 
-## Connection
-- [[Amir 2.0 and GULFTECH]] — the symbiotic relationship and the "Client Zero" strategy
+## Services & Strategy (July 2026 Planning Set)
+- [[Company Structure]] — "Hollywood Studio" model & hiring trigger (>$20K/mo recurring for 3 months → Project/Ops Manager)
+- [[Products and Services]] — 3-tier value-based service catalog ($5K–$150K+, never hourly, projects start at $25,000)
+- [[Target Audiences]] — Funded founders, scaling e-commerce ($2M–$10M/yr), UAE/Saudi enterprise innovators
+- [[Revenue Strategy]] — 6-month $500K pipeline & ramp model
+- [[Reality Check]] — Warm high-ticket sales vs. cold traffic
+- [[Gap Analysis]] — Pre-revenue readiness checklist
+- [[Website Content]] — One-page studio launch architecture & copy
+- [[Amir 2.0 and GULFTECH]] — Personal brand ("Client Zero") to GulfTech execution funnel
+- [[Builders Leap Role]] — Assessment of `builders_leap` Instagram
+
+## Repositories
+- `Gulf-Tech/website` — Studio site (Next.js 15 static export; needs trim to one-pager)
+- `Gulf-Tech/information` — Company identity & brand docs
+- `Gulf-Tech/e-commerce` — Agentic Commerce / GULFTECH Commerce base
+- `Gulf-Tech/oxin-automation` — VenueOps / GULFTECH Venue base
+- `Gulf-Tech/oxin-tv-backend`, `Gulf-Tech/oxin-tv-front`, `Gulf-Tech/oxin-tv-panels` — GULFTECH Media base
+- `amiryousefi/Amir2.0` — Personal & strategic planning docs
