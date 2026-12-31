@@ -42,5 +42,10 @@ Full-featured e-commerce platform. A native **agentic AI layer** over store oper
 ![[agentic-commerce-users-redacted.png]]
 ![[agentic-commerce-home-settings.png]]
 
+## 2027 Strategy (AI-first v2)
+- [[Agentic Commerce - Roadmap]]
+- [[Agentic Commerce - Market and Audience]]
+- [[Agentic Commerce - Website Presentation]]
+
 ---
 Back to [[GULFTECH]]
