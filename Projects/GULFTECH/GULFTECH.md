@@ -12,9 +12,9 @@ tags:
 Premium, founder-led AI & software studio based in Dubai (formal/license reference: **Gulftech Pioneer L.L.C-FZ** / Gulf Tech Industries). Revenue target: **$500,000 USD**.
 
 ## Core Products
-- [[Agentic Commerce]] — Full e-commerce platform with an autonomous agentic admin layer (built-in agents + client AI connection).
-- [[VenueOps]] — Multi-branch venue & station management with AI CRM, churn/session analytics, and dynamic pricing/promotions.
-- [[GULFTECH Media]] — White-label, YouTube-class niche video & media ecosystem with Web3 tokenomics, governance, and dual creator/viewer revenue sharing.
+- [[Agentic Commerce]] — Full e-commerce platform, live at oxintech.com. An autonomous agentic admin layer (built-in agents + client AI connection) is planned for v2 in 2027.
+- [[VenueOps]] — Multi-location gaming and entertainment venue management (stations, sessions, memberships, bookings, SMS CRM), live at 5 OxinGame branches. AI insights, churn and dynamic pricing are planned for v2 in 2027.
+- [[GULFTECH Media]] — Multi-creator video platform with a creator studio, ads and creator payouts (TodaysCrypto build). AI studio and an optional Web3 add-on are planned for v2.
 
 ## 2027 Strategy (AI-first v2)
 - [[GULFTECH - Product Portfolio Overview]] — next version of all three products as AI-first/agentic for the worldwide English market, with Drive folder and demo asset links.
