@@ -1,6 +1,6 @@
 ---
 created: 2026-07-31
-updated: 2026-12-27
+updated: 2026-12-31
 status: active
 tags:
   - gulftech
@@ -15,6 +15,11 @@ Premium, founder-led AI & software studio based in Dubai (formal/license referen
 - [[Agentic Commerce]] — Full e-commerce platform with an autonomous agentic admin layer (built-in agents + client AI connection).
 - [[VenueOps]] — Multi-branch venue & station management with AI CRM, churn/session analytics, and dynamic pricing/promotions.
 - [[GULFTECH Media]] — White-label, YouTube-class niche video & media ecosystem with Web3 tokenomics, governance, and dual creator/viewer revenue sharing.
+
+## 2027 Strategy (AI-first v2)
+- [[GULFTECH - Product Portfolio Overview]] — next version of all three products as AI-first/agentic for the worldwide English market, with Drive folder and demo asset links.
+- [[GULFTECH - Website Product Pages Plan]] — plan for the product pages on the GulfTech website.
+- [GulfTech - Product Strategy 2027](https://docs.google.com/document/d/1cXG-Q75Sf03z3g3muj0GhLtlYVW6ki-NrpQIONWBDws/edit?usp=drivesdk) — combined strategy Google Doc on Drive.
 
 ## Governance & Decisions
 - [[Decision Log]] — Running log of settled company, product, and workspace decisions.

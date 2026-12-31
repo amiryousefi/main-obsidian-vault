@@ -39,5 +39,10 @@ Multi-branch **venue and station management platform** built for any physical bu
 - [[VenueOps - Metrics Snapshot (2026-12-31)]] — aggregate Dey 1405 revenue, PS5 station utilization at Pounak, and user counts.
 - [[VenueOps - Operations and Known Issues (2026-12-31)]] — deploy state of both servers, known operational issues, and suggested fixes.
 
+## 2027 Strategy (AI-first v2)
+- [[VenueOps - Roadmap]]
+- [[VenueOps - Market and Audience]]
+- [[VenueOps - Website Presentation]]
+
 ---
 Back to [[GULFTECH]]

@@ -76,5 +76,10 @@ Detailed notes:
 - [[GULFTECH Media - Web3 and Revenue Model]]
 - [[GULFTECH Media - Sweden Case Study]]
 
+## 2027 Strategy (AI-first v2)
+- [[GULFTECH Media - Roadmap]]
+- [[GULFTECH Media - Market and Audience]]
+- [[GULFTECH Media - Website Presentation]]
+
 ---
 Back to [[GULFTECH]]
