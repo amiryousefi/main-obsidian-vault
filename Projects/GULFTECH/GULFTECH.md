@@ -20,6 +20,7 @@ Premium, founder-led AI & software studio based in Dubai (formal/license referen
 - [[GULFTECH - Product Portfolio Overview]] — next version of all three products as AI-first/agentic for the worldwide English market, with Drive folder and demo asset links.
 - [[GULFTECH - Website Product Pages Plan]] — plan for the product pages on the GulfTech website.
 - [GulfTech - Product Strategy 2027](https://docs.google.com/document/d/1cXG-Q75Sf03z3g3muj0GhLtlYVW6ki-NrpQIONWBDws/edit?usp=drivesdk) — combined strategy Google Doc on Drive.
+- [[GULFTECH - Go-to-Market and Pricing (2027)]]: target customers, sales channels, proposed package pricing (pending Amir's approval) and a 90-day sales plan.
 
 ## Governance & Decisions
 - [[Decision Log]] — Running log of settled company, product, and workspace decisions.
