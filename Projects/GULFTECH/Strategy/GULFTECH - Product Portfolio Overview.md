@@ -32,6 +32,10 @@ tags:
     - [site-demo-gulftech-media-monetization.jpg](https://drive.google.com/file/d/1Z8sKTyNGuPAfaOieh-fpZIXrmD13rrUz/view?usp=drivesdk)
     - [site-demo-gulftech-media-watch.jpg](https://drive.google.com/file/d/1ZGOZjBdUJFm0qwKEL6E57wSguYidWRJ7/view?usp=drivesdk)
     - [site-demo-gulftech-media-web3-module.jpg](https://drive.google.com/file/d/1D5RpaQ9kYNyaH3AJ2Yx3uuaONHhc8lRw/view?usp=drivesdk)
+- **Website Demo Assets — v2 Detailed (HTML/Playwright 2x/3x):** [v2 - Detailed](https://drive.google.com/drive/folders/1xFWFLpHmHtZAjAABt2oENkLBbO7APmpm)
+  - **Agentic Commerce v2 (17 PNGs):** [Agentic Commerce](https://drive.google.com/drive/folders/194s5JgNqullpgUx0r_pjjba2O9PC574_)
+  - **VenueOps v2 (17 PNGs):** [VenueOps](https://drive.google.com/drive/folders/1oFYK7x0XcVyir6k9DevHv98JbE4qkTYw)
+  - **GULFTECH Media v2 (17 PNGs):** [GULFTECH Media](https://drive.google.com/drive/folders/1Lr6IrhkRHh9tSYEGqVE21oIzRPziUzjx)
 
 ---
 

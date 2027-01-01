@@ -83,5 +83,37 @@ tags:
 - **Do I have to use GulfTech's LLM?** No. With native MCP support, you can connect your own Claude, OpenAI, or private enterprise models.
 - **What regions and currencies are supported?** Built for global LTR English markets with USD, EUR, GBP, and AED support via Stripe and regional payment gateways.
 
+
+## Demo Screens v2 (High-Resolution HTML/Playwright Suite)
+- **Palette Tokens:** Deep Emerald `#0F766E` · Growth `#10B981` · AI Violet `#7C3AED` · Warm Neutral `#FAFAF9` / `#FFFFFF` · Forest Sidebar `#0C1917` (see [[GULFTECH - Demo Design System]]).
+- **Drive Folder (17 PNGs):** [Agentic Commerce v2](https://drive.google.com/drive/folders/194s5JgNqullpgUx0r_pjjba2O9PC574_)
+
+### Contact Sheet Overview
+![[ac-contact-sheet.png]]
+
+### Desktop Product Pages (2880px wide, full-page)
+1. **Hero / Executive Dashboard + Agent Copilot:** ![[ac-desktop-01-dashboard.png]]
+2. **Catalog & Margin Intelligence (Bulk Bar + Open Row Menu):** ![[ac-desktop-02-catalog-list.png]]
+3. **Full Create/Edit Product Form (Validation, Toggles, Variants):** ![[ac-desktop-03-product-form.png]]
+4. **AI Agent Approvals, Diff Review & Immutable Audit Log:** ![[ac-desktop-04-agent-approvals.png]]
+5. **Settings & Bring-Your-Own-AI (MCP) Connections:** ![[ac-desktop-05-settings-mcp.png]]
+6. **Global LTR Storefront Product Page:** ![[ac-desktop-06-storefront-product.png]]
+
+### Sequential Flows (3 Steps Each)
+- **Flow A — Agent Imports Supplier Sheet:**
+  ![[ac-flow-a-step-1-upload-sheet.png]]
+  ![[ac-flow-a-step-2-price-diff.png]]
+  ![[ac-flow-a-step-3-approve-publish.png]]
+- **Flow B — Global Storefront Checkout:**
+  ![[ac-flow-b-step-1-cart-shipping.png]]
+  ![[ac-flow-b-step-2-payment.png]]
+  ![[ac-flow-b-step-3-confirmation.png]]
+
+### Mobile Apps (Raw 390×844 @ 3x & Framed)
+![[ac-mobile-01-merchant-approvals-raw.png]]
+![[ac-mobile-02-merchant-approvals-framed.png]]
+![[ac-mobile-03-shopper-storefront-raw.png]]
+![[ac-mobile-04-shopper-storefront-framed.png]]
+
 ---
 Back to [[GULFTECH]]
