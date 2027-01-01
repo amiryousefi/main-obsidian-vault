@@ -84,5 +84,37 @@ tags:
 - **Do we have to use Web3 or crypto?** Not at all. Out of the box, GULFTECH Media runs on standard email login and Stripe card payments. Web3 is a strictly optional enterprise add-on.
 - **What is live today vs. coming in 2027?** The 3-surface video platform, YouTube importer, timeline overlay editor, Ads Manager, and Stripe billing are already built; the Laravel 12/cloud transcoding upgrade, AI Creator Studio (chapters, dubbing, clips), AI Ads Copilot, and re-enabled Web3 add-on roll out across Q1–Q4 2027.
 
+
+## Demo Screens v2 (High-Resolution HTML/Playwright Suite)
+- **Palette Tokens:** Cinema Near-Black `#09090D` · Warm Coral-Red `#F43F5E` · Warm Amber `#F59E0B` · Dark Surface `#121218` (see [[GULFTECH - Demo Design System]]).
+- **Drive Folder (17 PNGs):** [GULFTECH Media v2](https://drive.google.com/drive/folders/1Lr6IrhkRHh9tSYEGqVE21oIzRPziUzjx)
+
+### Contact Sheet Overview
+![[gm-contact-sheet.png]]
+
+### Desktop Product Pages (2880px wide, full-page)
+1. **Hero / Dark Theater Viewer Watch Page (AI Summary, Chapters & Dubbing):** ![[gm-desktop-01-viewer-watch.png]]
+2. **Dark AI Creator Studio & 4-Track Timeline Editor:** ![[gm-desktop-02-studio-editor.png]]
+3. **Creator Video Catalog (Bulk AI Dubbing + Open Row Menu):** ![[gm-desktop-03-videos-list.png]]
+4. **Autonomous Monetization & Dual Revenue Share (70/15/15):** ![[gm-desktop-04-monetization-revshare.png]]
+5. **AI Ads Manager & Advertiser CRM (Fictional Publishers Only):** ![[gm-desktop-05-ads-manager.png]]
+6. **Settings & Optional Web3 Governance Add-On:** ![[gm-desktop-06-settings-web3.png]]
+
+### Sequential Flows (3 Steps Each)
+- **Flow A — Upload → AI Chapters, Subtitles & Dubbing → Publish:**
+  ![[gm-flow-a-step-1-upload.png]]
+  ![[gm-flow-a-step-2-ai-processing.png]]
+  ![[gm-flow-a-step-3-publish.png]]
+- **Flow B — Sponsor Creates Campaign → AI Targeting & Budget → Launch:**
+  ![[gm-flow-b-step-1-campaign-setup.png]]
+  ![[gm-flow-b-step-2-targeting-budget.png]]
+  ![[gm-flow-b-step-3-launch.png]]
+
+### Mobile Apps (Viewer App & Creator Stats — Raw & Framed)
+![[gm-mobile-01-viewer-app-raw.png]]
+![[gm-mobile-02-viewer-app-framed.png]]
+![[gm-mobile-03-creator-stats-raw.png]]
+![[gm-mobile-04-creator-stats-framed.png]]
+
 ---
 Back to [[GULFTECH]]

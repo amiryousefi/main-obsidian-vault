@@ -82,5 +82,37 @@ tags:
 - **Does it work with our existing PC cafe management software?** Yes — the core engine already integrates with iCafe Cloud for live PC status and sync, while giving you full control over consoles, simulators, VR, and tables.
 - **When do the AI Insights and Mobile App launch?** Core multi-branch operations are live today; AI Insights, churn scoring, and dynamic pricing enter Early Access in Q2 2027, followed by the guest mobile app in Q3 2027.
 
+
+## Demo Screens v2 (High-Resolution HTML/Playwright Suite)
+- **Palette Tokens:** Obsidian Night `#0B0B14` · Electric Violet `#7C3AED` · Neon Cyan `#22D3EE` · Optional Daylight Front-Desk `#F8FAFC` (see [[GULFTECH - Demo Design System]]).
+- **Drive Folder (17 PNGs):** [VenueOps v2](https://drive.google.com/drive/folders/1oFYK7x0XcVyir6k9DevHv98JbE4qkTYw)
+
+### Contact Sheet Overview
+![[vo-contact-sheet.png]]
+
+### Desktop Product Pages (2880px wide, full-page)
+1. **Hero / Multi-Location Live Floor & Station Map:** ![[vo-desktop-01-floor-map.png]]
+2. **Member Directory & Churn CRM (Bulk Bar + Open Row Menu):** ![[vo-desktop-02-members-list.png]]
+3. **Full Station & Dynamic Rate Rule Form (Validation & Toggles):** ![[vo-desktop-03-station-pricing-form.png]]
+4. **AI Yield Insights & Weekly Utilization Heatmap:** ![[vo-desktop-04-ai-insights.png]]
+5. **Daylight Front-Desk Reception & Booking Calendar (Light Mode):** ![[vo-desktop-05-reception-light.png]]
+6. **Settings & Multi-Branch Hardware Configuration:** ![[vo-desktop-06-settings-branches.png]]
+
+### Sequential Flows (3 Steps Each)
+- **Flow A — Walk-In Check-In to Checkout & Settlement:**
+  ![[vo-flow-a-step-1-checkin-assign.png]]
+  ![[vo-flow-a-step-2-active-extend.png]]
+  ![[vo-flow-a-step-3-checkout-receipt.png]]
+- **Flow B — AI Dynamic Pricing → Simulate → Apply:**
+  ![[vo-flow-b-step-1-recommendation.png]]
+  ![[vo-flow-b-step-2-simulate.png]]
+  ![[vo-flow-b-step-3-applied.png]]
+
+### Mobile Apps (Guest Booking & Staff Floor — Raw & Framed)
+![[vo-mobile-01-guest-booking-raw.png]]
+![[vo-mobile-02-guest-booking-framed.png]]
+![[vo-mobile-03-staff-floor-raw.png]]
+![[vo-mobile-04-staff-floor-framed.png]]
+
 ---
 Back to [[GULFTECH]]
